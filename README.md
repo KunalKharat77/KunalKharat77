@@ -129,7 +129,7 @@ HTML structure, CSS layouts, navigation, and frontend design skills.
 
 `HTML` `CSS`
 
-🔗 **Live Demo:** [Portfolio](https://amazon-homepage-clone-ivory.vercel.app/)
+🔗 **Live Demo:** [Link](https://amazon-homepage-clone-git-main-kk-5d8e.vercel.app/)
 
 🔗 **Source Code:** [GitHub Repository](https://github.com/KunalKharat77/Amazon_Homepage_Clone.git)
 
