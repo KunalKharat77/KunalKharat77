@@ -171,37 +171,6 @@ problem solving, and practical implementation.
 
 ---
 
-# 📚 Currently Learning
-
-```text
-C++ & STL
-    ↓
-Data Structures & Algorithms
-    ↓
-Problem Solving
-    ↓
-Web Development
-    ↓
-More Advanced Computer Science Concepts
-```
-
-I'm currently focused on building a strong foundation rather than
-trying to learn every technology at once.
-
----
-
-# 🎯 2026 Goals
-
-* [ ] Become stronger in Data Structures & Algorithms
-* [ ] Solve more challenging programming problems
-* [ ] Build better web projects
-* [ ] Learn modern development technologies
-* [ ] Build meaningful real-world projects
-* [ ] Contribute to open source
-* [ ] Secure a paid internship
-
----
-
 # ⚡ What I Believe
 
 > **Consistency beats intensity.**
