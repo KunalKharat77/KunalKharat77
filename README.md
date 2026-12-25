@@ -54,13 +54,13 @@ improving my technical skills through hands-on work.
 ### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,python" />
+<img src="https://skillicons.dev/icons?i=cpp,c,python" />
 </p>
 
 ### 🌐 Web Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css" />
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
 ### 🔧 Tools & Platforms
